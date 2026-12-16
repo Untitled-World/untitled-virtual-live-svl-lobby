@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-virtual-live-svl-lobby",
+  "kind": "virtual_live",
+  "mode": "child",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-virtual-live-svl-lobby/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-virtual-live-svl-lobby/",
+  "status": "planned"
+}
