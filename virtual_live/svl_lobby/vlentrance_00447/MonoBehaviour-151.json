@@ -1,0 +1,17 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 5839887783339135100
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -8000127383205603681
+  },
+  "m_Name": "",
+  "upRadus": 1.600000023841858,
+  "downRadus": 3.700000047683716,
+  "height": 0.9300000071525574,
+  "baseAngle": 141.0,
+  "angleWidth": 45.0
+}
