@@ -1,0 +1,24 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -915280467655663106
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6968530714743331564
+  },
+  "m_Name": "",
+  "octave": 3,
+  "noteType": 4,
+  "meshRenderer": {
+    "m_FileID": 0,
+    "m_PathID": -8815391305597630170
+  },
+  "lightColor": {
+    "r": 0.6204514503479004,
+    "g": 0.48627448081970215,
+    "b": 1.0,
+    "a": 1.0
+  }
+}

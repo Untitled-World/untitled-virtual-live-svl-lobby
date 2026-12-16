@@ -1,0 +1,162 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -6259273184951150681
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -8359262565949264480
+  },
+  "m_Name": "",
+  "enterArea": {
+    "m_FileID": 0,
+    "m_PathID": 8611891677823062322
+  },
+  "navMeshData": {
+    "m_FileID": 1,
+    "m_PathID": 6018279297020163350
+  },
+  "openCanvasRoot": {
+    "m_FileID": 0,
+    "m_PathID": 6133832209733995892
+  },
+  "iconRootPins": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -4727545004847056185
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7052264890612396733
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8632708921500840838
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8064125752747816656
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 61931430487068343
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6101565434844144161
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1962439826133903667
+    }
+  ],
+  "focusMaxLeft": -12.5,
+  "focusMaxRight": 12.5,
+  "focusMaxNear": -9.199999809265137,
+  "focusMaxFar": 14.0,
+  "fountain": {
+    "m_FileID": 0,
+    "m_PathID": -2563298504889684796
+  },
+  "ringDisplayRenderer": {
+    "m_FileID": 0,
+    "m_PathID": -3228269715534032945
+  },
+  "steadyFountains": [],
+  "timedFountains": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 8658750825176341293
+    }
+  ],
+  "minuteHands": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 8726528172810635400
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1163013271576152123
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1796562991488217264
+    }
+  ],
+  "hourHands": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 1807532142301118873
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1400712480474189560
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5702363112711314090
+    }
+  ],
+  "monitor": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "swings": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 2568627924514595314
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1967437425840970322
+    }
+  ],
+  "slide": {
+    "m_FileID": 0,
+    "m_PathID": 1110154126138673488
+  },
+  "eventTeamChangeObj": {
+    "m_FileID": 0,
+    "m_PathID": 5436625748506513410
+  },
+  "floatPoints": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -6758417348711414025
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -9083202451933264692
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4746420118230614630
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1694969252833338946
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4903370676602001844
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -9124131928914911613
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4567963088585283888
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 402537160714423691
+    }
+  ],
+  "streamingLiveTicketVendorObject": {
+    "m_FileID": 0,
+    "m_PathID": 788316907951172408
+  },
+  "tileAnimations": []
+}

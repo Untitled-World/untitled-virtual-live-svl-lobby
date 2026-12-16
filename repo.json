@@ -7,5 +7,5 @@
   "keyType": "bundle-name",
   "urlTemplate": "https://untitled-world.github.io/untitled-virtual-live-svl-lobby/{path}",
   "deliveryBaseUrl": "https://untitled-world.github.io/untitled-virtual-live-svl-lobby/",
-  "status": "planned"
+  "status": "ready"
 }

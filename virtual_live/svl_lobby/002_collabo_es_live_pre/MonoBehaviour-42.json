@@ -1,0 +1,27 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 4102018773555654701
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -5719339092891323286
+  },
+  "m_Name": "",
+  "monitorTarget": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 159613880948500186
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4643521283357957900
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2159830934830098725
+    }
+  ],
+  "songAreaRadius": 4.0
+}
