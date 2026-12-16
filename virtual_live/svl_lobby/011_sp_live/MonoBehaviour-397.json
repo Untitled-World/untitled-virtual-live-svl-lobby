@@ -1,0 +1,28 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 3123890528318535662
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 4207328458818153935
+  },
+  "m_Name": "",
+  "navMeshAgent": {
+    "m_FileID": 0,
+    "m_PathID": -5288717006557017828
+  },
+  "radius": 0.3499999940395355,
+  "power": 5.0,
+  "drag": 5.0,
+  "boundThreshold": 0.20000000298023224,
+  "viewMeshAnimator": {
+    "m_FileID": 0,
+    "m_PathID": -3737734022339026249
+  },
+  "kickEffect": {
+    "m_FileID": 0,
+    "m_PathID": 2606188826094262516
+  }
+}
